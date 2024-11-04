@@ -1,0 +1,14 @@
+## Listado de funcionalidades
+
+| Identificador                                | Nombre                        | Resumen | Detalla |Revisa |
+|----------------------------------------------|-------------------------------|----------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|--------|
+| [**HU01**](HU01)                           | Consultar el listado de actores                 | Como administrador deseo crear una carrera para asignarle apuestas y competidores. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | [Gerardo Orozco](https://github.com/gorozcoua)       | [Andrés Peña](https://github.com/5x5x5-cube) |
+| [**HU02**](HU02)                           | Consultar la información detallada de un actor                | Como administrador quiero editar una carrera para actualizar o corregir la información. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | [Gerardo Orozco](https://github.com/gorozcoua)       |[Andrés Peña](https://github.com/5x5x5-cube)  |
+| [**HU03**](HU03)                           | Consultar el listado de directores                |  |  | |
+| [**HU04**](HU04)                           | Consultar la información detallada de un director              | | | |
+| [**HU05**](HU05)                           | Consultar listado de géneros               | Como visitante quiero ver el listado de los géneros de películas para poder explorar las principales producciones cinematográficas de cada uno.| [Andrés Peña](https://github.com/5x5x5-cube)       | Ronald Carrascal |
+| [**HU06**](HU06)                           | Consultar la información detallada de un género | Como visitante quiero ver las películas que pertenecen a un genero específico para poder explorar las principales producciones cinematográficas de mi interés. | [Andrés Peña](https://github.com/5x5x5-cube)       |Ronald Carrascal  |
+| [**HU07**](HU07)                           | Consultar el listado de películas | Como visitante quiero  ver el listado de las  películas para poder explorar las principales producciones cinematográficas. | Ronald Carrascal       |[Gerardo Orozco](https://github.com/gorozcoua)| 
+| [**HU08**](HU08)                           | Consultar la información detallada de una película | Como visitante quiero  ver la información detallada de las películas para poder tener la información completa de cada una de estas. | Ronald Carrascal       |[Gerardo Orozco](https://github.com/gorozcoua)|
+| [**HU09**](HU09)                           | Consultar el listado de plataformas | | | |
+| [**HU10**](HU10)                           | Consultar la información detallada de una plataforma | |  | |
