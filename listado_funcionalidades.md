@@ -12,4 +12,5 @@
 | [F008](F008)  | Crear miembro                          | Esta funcionalidad permite crear miembros y membresías.                                                                                                |     Gerardo Orozco         |
 | [F009](F009)  | Editar miembro                         | Esta funcionalidad permite editar miembros y membresías.                                                                                               |     Gerardo Orozco         |
 | [F010](F010)  | Crear Tag                              | Esta funcionalidad permite crear un tag para poder clasificar los posteos del sitio.                                                                   |             |
-| [F011](F011)  | Ver Tag                                | Esta funcionalidad permite ver tag de clasificación de contenido desplegado.                                                                           |             |
+| [F011](F011)  | Ver Tag                                | Esta funcionalidad permite ver tag de clasificación de contenido desplegado.  | |                                                                         
+| [F012](F012)  | Iniciar sesión como administrador.     | Esta funcionalidad permite ingresar las credenciales de administrador para acceder a las funcionalidades del CSM | Andrés Peña |
