@@ -11,6 +11,15 @@
 | | Debido a la limitada documentación disponible, no fue posible determinar si la herramienta posee un modo de ejecución headless. Por lo tanto, esto se ve reflejado en un mayor tiempo requerido para la ejecución de los escenarios |
 | | Durante la ejecución de los tests, kraken continuamente toma el foco de la maquina sobre el navegador en el cual se están corriendo las pruebas, interfiriendo con la ejecución de alguna otra actividad en la misma máquina |
 | | Debido a que los escenarios de prueba definidos dentro de un mismo archivo `.feature` se ejecutan en paralelo, aún si estos dos escenarios de pruebas son independientes, puede generarse conflicto durante la ejecución de las pruebas generando falsos positivos (flaky tests). Para evitar esto, fue necesario, en ciertas funcionalidades, dividir los escenarios de prueba en diferentes archivos `.feature` |
+||En algunos casos los errores no son reportados en la documentacion o no son muy claros: por ejemplo el siguiente error donde me dice que el sistema no me permite abrir de nuevo el navegador, pero solo me pasa con esta herramienta: 
+1 scenario (1 passed)
+11 steps (11 passed)
+0m29.296s (executing steps: 0m29.284s)
+node:fs:573
+  return binding.open(
+                 ^
+
+Error: EPERM: operation not permitted, open 'C:\proyectos\Uniandes-Ghost\packages\kraken\.kraken\.device_directory'|
 
 ## Pros y Contras Crypress
 
