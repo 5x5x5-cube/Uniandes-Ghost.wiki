@@ -11,7 +11,7 @@
 | | Debido a la limitada documentación disponible, no fue posible determinar si la herramienta posee un modo de ejecución headless. Por lo tanto, esto se ve reflejado en un mayor tiempo requerido para la ejecución de los escenarios |
 | | Durante la ejecución de los tests, kraken continuamente toma el foco de la maquina sobre el navegador en el cual se están corriendo las pruebas, interfiriendo con la ejecución de alguna otra actividad en la misma máquina |
 | | Debido a que los escenarios de prueba definidos dentro de un mismo archivo `.feature` se ejecutan en paralelo, aún si estos dos escenarios de pruebas son independientes, puede generarse conflicto durante la ejecución de las pruebas generando falsos positivos (flaky tests). Para evitar esto, fue necesario, en ciertas funcionalidades, dividir los escenarios de prueba en diferentes archivos `.feature` |
-||En algunos casos los errores no son reportados en la documentacion o no son muy claros: por ejemplo el siguiente error donde me dice que el sistema no me permite abrir de nuevo el navegador, pero solo me pasa con esta herramienta:![eror](https://github.com/user-attachments/assets/b7e6f8bb-25d5-4e35-8760-f9a6df317885)|
+||En algunos casos los errores no son reportados en la documentacion o no son muy claros: por ejemplo el siguiente error donde me dice que el sistema no me permite abrir de nuevo el navegador, pero solo me pasa con esta herramienta:![eror](https://github.com/user-attachments/assets/b7e6f8bb-25d5-4e35-8760-f9a6df317885) Este error no me permite ejecutar varios feature en una misma ejecución.|
 
 ## Pros y Contras Crypress
 
