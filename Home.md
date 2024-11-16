@@ -18,4 +18,5 @@ Welcome to the Uniandes-Ghost wiki!
 ### [Listado de funcionalidades para regresión visual](listado-funcionalidades-para-regresion-visual)
 ### [Pros y Contras](kraken_cypress_pro_con_regresion)
 ### [Incidencias reportadas](https://github.com/5x5x5-cube/Uniandes-Ghost/issues)
+### [Estrategia de pruebas presupuesto 2](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EZ6fcmK_D1lGuKh6rLv-eRAB31Ie-k83YujWyp9JhywOqQ?e=315xWC)
 
