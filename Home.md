@@ -17,4 +17,5 @@ Welcome to the Uniandes-Ghost wiki!
 
 ### [Listado de funcionalidades para regresión visual](listado-funcionalidades-para-regresion-visual)
 ### [Pros y Contras](kraken_cypress_pro_con_regresion)
+### [Incidencias reportadas](https://github.com/5x5x5-cube/Uniandes-Ghost/issues)
 
