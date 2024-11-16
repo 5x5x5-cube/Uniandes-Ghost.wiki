@@ -7,6 +7,14 @@ Welcome to the Uniandes-Ghost wiki!
 
 ## Semana 6 - Pruebas de regresión visual
 
+### Equipo
+
+| Apellidos | Nombres | Email Uniandes               | Usuario GitHub                                |
+| --------- | ------- | ---------------------------- | --------------------------------------------- |
+| Peña      | Andrés  | ae.pena@uniandes.edu.co      | [5x5x5-cube](https://github.com/5x5x5-cube)   |
+| Orozco    | Gerardo | g.orozcos@uniandes.edu.co    | [gorozcoua](https://github.com/gorozcoua)     |
+| Carrascal | Ronald  | r.carrascalc@uniandes.edu.co | [rcarrascalc](https://github.com/rcarrascalc) |
+
 ### [Listado de funcionalidades para regresión visual](listado_funcionalidades_para_regresion_visual)
 ### [Pros y Contras](kraken_cypress_pro_con_regresion)
 
