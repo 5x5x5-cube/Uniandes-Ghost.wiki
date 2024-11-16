@@ -7,6 +7,6 @@ Welcome to the Uniandes-Ghost wiki!
 
 ## Semana 6 - Pruebas de regresión visual
 
-### [Listado de funcionalidades para regresión visual](listado_funcionalidades para regresion visual)
+### [Listado de funcionalidades para regresión visual](listado_funcionalidades_para_regresion_visual)
 ### [Pros y Contras](kraken_cypress_pro_con_regresion)
 
