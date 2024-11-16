@@ -15,6 +15,6 @@ Welcome to the Uniandes-Ghost wiki!
 | Orozco    | Gerardo | g.orozcos@uniandes.edu.co    | [gorozcoua](https://github.com/gorozcoua)     |
 | Carrascal | Ronald  | r.carrascalc@uniandes.edu.co | [rcarrascalc](https://github.com/rcarrascalc) |
 
-### [Listado de funcionalidades para regresión visual](listado_funcionalidades_para_regresion_visual)
+### [Listado de funcionalidades para regresión visual](listado-funcionalidades-para-regresion-visual)
 ### [Pros y Contras](kraken_cypress_pro_con_regresion)
 
