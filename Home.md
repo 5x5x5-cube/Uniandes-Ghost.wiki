@@ -5,5 +5,8 @@ Welcome to the Uniandes-Ghost wiki!
 ### [Listado de funcionalidades](listado_funcionalidades)
 ### [Pros y Contras: Kraken - Cypress](kraken_cypress_pro_con)
 
+## Semana 6 - Pruebas de regresión visual
 
+### [Listado de funcionalidades para regresión visual](listado_funcionalidades para regresion visual)
+### [Pros y Contras](kraken_cypress_pro_con_regresion)
 
