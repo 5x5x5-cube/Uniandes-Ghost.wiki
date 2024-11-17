@@ -19,5 +19,6 @@ Welcome to the Uniandes-Ghost wiki!
 ### [Pros y Contras](kraken_cypress_pro_con_regresion)
 ### [Video -  Resultado de generación VRT](vrt_results)
 ### [Incidencias reportadas](https://github.com/5x5x5-cube/Uniandes-Ghost/issues)
+### [Estrategia de pruebas presupuesto 1](https://uniandes-my.sharepoint.com/:b:/r/personal/g_orozcos_uniandes_edu_co/Documents/PRIMER%20SEMESTRE/Pruebas/SEMANA%206/Estrategia%201%20Semana%206.pdf?csf=1&web=1&e=P7rYHE)
 ### [Estrategia de pruebas presupuesto 2](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EZ6fcmK_D1lGuKh6rLv-eRAB31Ie-k83YujWyp9JhywOqQ?e=315xWC)
 
