@@ -1,0 +1,9 @@
+# Pool de datos a-priori
+
+Para la generación de los datos se utilizó la herramienta `cypress` junto con `mockaroo` para generar un archivo JSON con 50 registros con el tipo de dato `Naughty strings`, enfocandonos en encontrar bugs en la funcionalidad de creación de posts de la ABP.
+
+Inicialmente, se intentó implementar las pruebas creando un endpoint de consulta en `mockaroo` el cual era consultado antes de iniciar la ejecución del `spec`, lo cual no fue exitoso. Posteriormente, se intentó utilizar la funcionalidad de fixtures que ofrece `Cypress`, almacenando estos archivos localmente y cargandolos antes de iniciar las pruebas pero tampoco fue exitoso. Esto se debe a que `Cypress` detecta los test que necesita ejecutar al momento de cargar un archivo `spec` por lo que no es posible generar tests de forma programática una vez iniciada la ejecución. Es decir, el API de Cypress no cuenta con un mecanismo directo para implementar pruebas parametrizadas semejantes a los ofrecidos por Gherkin como Data tables y Scenarios outlines.
+
+Por lo tanto, se implementaron las pruebas parametrizadas importando directamente el archivo JSON con el data pool, almacenado localmente, y recorriendo este archivo para generar las pruebas para cada registro. De esta forma, al estar disponible el data pool tan pronto `Cypress` el archivo spec, fue posible crear programaticamente 50 escenarios de prueba para la creación de posts en la ABP.
+
+Ahora bien, el escenario de prueba originalmente incluía el inicio de sesión den la ABP pero esta tiene un bloqueo de seguridad si se realizan demasiados intentos en cortos periodos de tiempo. Para evitar este bloqueo, se realiza un inicio de sesión una única vez, se guarda la cookie de sesión de administrador como una variable de `Cypress` y se setea esta cookie antes de iniciar cada escenario de prueba. De este forma, las pruebas son más rápidas al no necesiar un inicio de sesión y se evita el bloqueo por reintentos.
