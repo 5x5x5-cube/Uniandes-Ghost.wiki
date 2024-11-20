@@ -22,3 +22,7 @@ Welcome to the Uniandes-Ghost wiki!
 ### [Estrategia de pruebas presupuesto 1](https://uniandes-my.sharepoint.com/:b:/r/personal/g_orozcos_uniandes_edu_co/Documents/PRIMER%20SEMESTRE/Pruebas/SEMANA%206/Estrategia%201%20Semana%206.pdf?csf=1&web=1&e=P7rYHE)
 ### [Estrategia de pruebas presupuesto 2](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EZ6fcmK_D1lGuKh6rLv-eRAB31Ie-k83YujWyp9JhywOqQ?e=315xWC)
 
+## Semana 7 - Estrategías de generación de datos
+
+### [Descripción de estrategias](descripcion_estrategias)
+
