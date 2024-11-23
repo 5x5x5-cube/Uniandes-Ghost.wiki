@@ -13,3 +13,4 @@ Algo importante es que con la generación de un set de datos aleatorio de manera
 
 # Escenario aleatorio
 Para los escenarios anteriormente establecidos y nuevos se utilizó faker para generar aleatoriedad en los datos de entrada que anteriormente estaban fijos. Faker permite ingresar datos que dificilmente a un humano se le ocurren y por tanto, esto permite descubir errores causados por condiciones de frontera de una forma óptima y segura.
+El enfoque de escenario aleatorio en nuestro conjunto de pruebas nos permitió evaluar como se comportaba el sistema especialmente en los casos de texto muy largo e ingreso de caracteres especiales. La aplicación de este enfoque nos permitió descubrir incidencias relacionadas a texto indeseado en algunos módulos del sistema.
