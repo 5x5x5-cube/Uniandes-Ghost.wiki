@@ -11,5 +11,5 @@ Para los escenarios anteriormente vistos utilizamos Cypress con mockaroo para ge
 
 Algo importante es que con la generación de un set de datos aleatorio de manera dinámica me permite un comportamiento de un escenario agrupado por set de datos, de tal manera que podemos obtener el oráculo de la prueba dependiendo de esos datos generados de manera dinamica.
 
-# escenario aleatorio
+# Escenario aleatorio
 Para los escenarios anteriormente establecidos y nuevos se utilizó faker para generar aleatoriedad en los datos de entrada que anteriormente estaban fijos. Faker permite ingresar datos que dificilmente a un humano se le ocurren y por tanto, esto permite descubir errores causados por condiciones de frontera de una forma óptima y segura.
