@@ -10,3 +10,6 @@ Posteriormente, se modificaron los escenarios para que se genere una prueba por 
 Para los escenarios anteriormente vistos utilizamos Cypress con mockaroo para generación de datos dinámicos, ya que esta herramienta me permite por medio de un API generar datos de manera dinámica sin tenerlos guardados "a Priori". Este tipo de pruebas nos ayuda a verificar como se comporta el escenario en un ambiente parecido al productivo, ya que los datos se van generando de manera dinámica.
 
 Algo importante es que con la generación de un set de datos aleatorio de manera dinámica me permite un comportamiento de un escenario agrupado por set de datos, de tal manera que podemos obtener el oráculo de la prueba dependiendo de esos datos generados de manera dinamica.
+
+# escenario aleatorio
+Para los escenarios anteriormente establecidos y nuevos se utilizó faker para generar aleatoriedad en los datos de entrada que anteriormente estaban fijos. Faker permite ingresar datos que dificilmente a un humano se le ocurren y por tanto, esto permite descubir errores causados por condiciones de frontera de una forma óptima y segura.
