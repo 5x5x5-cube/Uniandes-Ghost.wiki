@@ -25,4 +25,4 @@ Welcome to the Uniandes-Ghost wiki!
 ## Semana 7 - Estrategías de generación de datos
 
 ### [Descripción de estrategias](descripcion_estrategias)
-
+### [Incidencias reportadas](https://github.com/5x5x5-cube/Uniandes-Ghost/issues)
