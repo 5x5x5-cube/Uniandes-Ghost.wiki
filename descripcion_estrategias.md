@@ -11,6 +11,9 @@ Para los escenarios anteriormente vistos utilizamos Cypress con mockaroo para ge
 
 Algo importante es que con la generación de un set de datos aleatorio de manera dinámica me permite un comportamiento de un escenario agrupado por set de datos, de tal manera que podemos obtener el oráculo de la prueba dependiendo de esos datos generados de manera dinamica.
 
+En algunos casos el API de Mockaroo no me arroja algunos campos que debería arrojar.
+Por ejemplo si tengo un campo aleatorio para el nombre de una pagina, llega el momento en el que no tiene datos para generar y simplemente ese atributo no lo trae. Esto genera algunos inconvenientes con cypress, ya que no puedo injectar datos undefined
+
 # Escenario aleatorio
 Para los escenarios anteriormente establecidos y nuevos se utilizó faker para generar aleatoriedad en los datos de entrada que anteriormente estaban fijos. Faker permite ingresar datos que dificilmente a un humano se le ocurren y por tanto, esto permite descubir errores causados por condiciones de frontera de una forma óptima y segura.
 
