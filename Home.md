@@ -26,3 +26,7 @@ Welcome to the Uniandes-Ghost wiki!
 
 ### [Descripción de estrategias](descripcion_estrategias)
 ### [Incidencias reportadas](https://github.com/5x5x5-cube/Uniandes-Ghost/issues)
+
+## Semana 8
+
+### [Retrospectiva](retrospectiva)
