@@ -8,7 +8,7 @@
 | Integrante                                   |  ¿Qué debo empezar hacer? (ADD)| 
 |----------------------------------------------|-------------|
 | Ronald Carrascal                             |             |
-| Andrés Peña                                  |              |
+| Andrés Peña                                  | Tomar en consideración los limitantes que puede haber al ejecutar los suites de pruebas en diferentes sistemas operativos.             |
 | Gerardo Orozco                               |             | 
 
 
