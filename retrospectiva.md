@@ -18,7 +18,7 @@
 | Andrés Peña                                  |             |
 | Gerardo Orozco                               |             | 
 
-| Integrante                                   |  ¿Qué debo hacer mejor? (IMPROVE)|| 
+| Integrante                                   |  ¿Qué debo hacer mejor? (IMPROVE)|
 |----------------------------------------------|-------------|
 | Ronald Carrascal                             |             |
 | Andrés Peña                                  |             |
