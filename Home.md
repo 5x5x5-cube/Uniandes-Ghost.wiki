@@ -33,6 +33,6 @@ Welcome to the Uniandes-Ghost wiki!
 ### [Listado de funcionalidades](listado_funcionalidades)
 ### [Pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/ae_pena_uniandes_edu_co/EUC1YpNXIbZJjwOyn7bUZx4BnjsmGqZuR0atrw0O5Zh4sA?e=PhlUA4)
 ### [Incidencias reportadas](https://github.com/5x5x5-cube/Uniandes-Ghost/issues)
-### [Pros y Contras Estrategias de Datos](estratetias_datos)
+### [Pros y Contras Estrategias de Datos](estrategias_datos)
 ### [Retrospectiva](retrospectiva)
 ### [Video](video-semana-8)
