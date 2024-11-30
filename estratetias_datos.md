@@ -1,13 +1,13 @@
 | Estrategia            | Ventajas                                                                                   | Desventajas                                                                                |
 |-----------------------|-------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
-| **Datos a-priori**    | - Repetibilidad y consistencia.                                                           | - Rigidez: no refleja variaciones reales o casos inesperados.                            |
+| **Datos a-priori**    | - Repetibilidad y consistencia.                                                           | - No refleja variaciones reales o casos inesperados.                            |
 |                       | - Control total sobre los casos específicos.                                              | - Mantenimiento elevado si cambian los requisitos.                                       |
 |                       | - Facilita el debugging al ser fácilmente reproducibles.                                  | - Posibilidad de sesgo, no representa datos reales.                                      |
 |                       | - Cumplimiento exacto de requisitos.                                                     |                                                                                          |
-| **Pseudo-aleatorios** | - Escalabilidad: permite generar grandes volúmenes de datos.                              | - Inconsistencia si los datos no se almacenan.                                           |
-|                       | - Cercanía a escenarios reales mediante reglas configuradas.                              | - Configuración compleja para sistemas con reglas detalladas.                           |
-|                       | - Automatización: herramientas como Mockaroo facilitan su uso.                            | - Riesgo de datos inválidos si las reglas no son precisas.                               |
-|                       | - Variedad que ayuda a descubrir problemas no previstos.                                  |                                                                                          |
-| **Aleatorios**        | - Explora casos no previstos, ideal para pruebas exploratorias o de fuzzing.              | - Difícil de reproducir errores encontrados.                                             |
-|                       | - Fácil de implementar sin necesidad de configuraciones complejas.                        | - Cobertura desordenada: puede no cubrir escenarios clave.                               |
-|                       | - Reduce el sesgo al generar datos sin intervención humana.                               | - Generación de datos poco realistas o no representativos del mundo real.                |
+| **Pseudo-aleatorios** | - Permite generar grandes volúmenes de datos.                              | - Inconsistencia si los datos no se almacenan.                                           |
+|                       | - Hay una mayor cercanía a escenarios reales mediante reglas configuradas.                              | - Configuración compleja para sistemas con reglas detalladas.                           |
+|                       | - Herramientas como Mockaroo facilitan su implementación.                            | - Riesgo de datos inválidos si las reglas no son precisas.                               |
+|                       | - La pseudo aleatoriedad ayuda a descubrir problemas no previstos.                                  |                                                                                          |
+| **Aleatorios**        | - Explora casos no previstos.              | - Puede dificultarse reproducir errores encontrados.                                             |
+|                       | - Fácil de implementar sin necesidad de configuraciones complejas.                        |    - Generación de datos poco realistas o no representativos para el sistema.                                           |
+|                       | - Reduce el sesgo al generar datos sin intervención humana.                               || 
