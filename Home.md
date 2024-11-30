@@ -29,4 +29,8 @@ Welcome to the Uniandes-Ghost wiki!
 
 ## Semana 8
 
+### [Listado de funcionalidades](listado_funcionalidades)
+### [Estrategia de pruebas ](https://uniandes-my.sharepoint.com/:w:/g/personal/ae_pena_uniandes_edu_co/EVxKiXKyb4JCl0_TPf3_BjABunXtsQ82P6c6FBRYTgyzTQ?e=uVtC8k)
+### [Pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/ae_pena_uniandes_edu_co/EUC1YpNXIbZJjwOyn7bUZx4BnjsmGqZuR0atrw0O5Zh4sA?e=PhlUA4)
+### [Incidencias reportadas](https://github.com/5x5x5-cube/Uniandes-Ghost/issues)
 ### [Retrospectiva](retrospectiva)
