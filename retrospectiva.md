@@ -1,8 +1,8 @@
 ## DAKI
 | Integrante                                   | ¿Qué debo dejar de hacer? (DROP)| 
 |----------------------------------------------|-------------|
-| Ronald Carrascal                             | Levantar la mano cuando lo requiero            |
-| Andrés Peña                                  |             |
+| Ronald Carrascal                             | No levantar la mano cuando lo requiero            |
+| Andrés Peña                                  | No consultar a tiempo con los tutores            |
 | Gerardo Orozco                               | No preguntar cuando tengo dificultades técnicas            | 
 
 | Integrante                                   |  ¿Qué debo empezar hacer? (ADD)| 
