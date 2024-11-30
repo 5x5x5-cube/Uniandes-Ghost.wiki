@@ -12,3 +12,5 @@
 | [F009](F009)  | Editar miembro                         | Esta funcionalidad permite editar miembros y membresías.                                                                                               |     Gerardo Orozco         |
 | [F010](F010)  | Crear Tag                              | Esta funcionalidad permite crear un tag para poder clasificar los posteos del sitio.                                                                   |  Andrés Peña   |                                                                       
 | [F012](F012)  | Iniciar sesión como administrador.     | Esta funcionalidad permite ingresar las credenciales de administrador para acceder a las funcionalidades del CSM | Andrés Peña |
+| [F013](F013)  | Configurar metadata del sitio.     | Esta funcionalidad permite configurar información adicional que puede ser mostrada en buscadores (Google) o páginas externas como X y Facebook | Andrés Peña |
+| [F014](F014)  | Gestionar navegación.     | Esta funcionalidad permite configurar los items mostrados en el menú principal del sitio web. | Andrés Peña |
